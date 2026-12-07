@@ -25,12 +25,12 @@
 <link rel="preload" href="assets/img/sujal-desk.webp" as="image" type="image/webp" media="(min-width: 701px)">
 <link rel="preload" href="assets/img/sujal-desk-sm.webp" as="image" type="image/webp" media="(max-width: 700px)">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="assets/site.css?v=3">
-<script src="assets/js/fx.js?v=3" defer></script>
-<script src="assets/js/hero.js?v=3" defer></script>
-<script src="assets/js/head.js?v=3" defer></script>
-<script src="assets/js/work.js?v=3" defer></script>
-<script src="assets/js/game.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=4">
+<script src="assets/js/fx.js?v=4" defer></script>
+<script src="assets/js/hero.js?v=4" defer></script>
+<script src="assets/js/head.js?v=4" defer></script>
+<script src="assets/js/work.js?v=4" defer></script>
+<script src="assets/js/game.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,9 +46,11 @@
   <nav class="nav-links" aria-label="Sections">
     <a href="#work" data-scramble>Work</a>
     <a href="#head" data-scramble>Inside my head</a>
+    <a href="/books/" data-scramble>Books</a>
     <a href="#wins" data-scramble>Wins</a>
     <a href="#contact" data-scramble>Contact</a>
   </nav>
+  <a class="nav-books" href="/books/">Books</a>
   <a class="nav-cta" href="Sujal_Negi_Resume.pdf" target="_blank" rel="noopener"><span data-scramble>Résumé</span></a>
 </header>
 
@@ -64,7 +66,7 @@
     </div>
     <div class="hero-r">
       <p class="lede">Everything on this desk is something I’ve built, led or written. Point at it, and it shows you what it’s made of.</p>
-      <p class="hero-btns"><a class="btn-pill" href="#work">See my work</a><a class="btn-text" href="#head">Inside my head →</a></p>
+      <p class="hero-btns"><a class="btn-pill" href="#work">See my work</a><a class="btn-text btn-books" href="/books/">Read my books</a><a class="btn-text" href="#head">Inside my head →</a></p>
     </div>
   </div>
 
@@ -81,7 +83,7 @@
       <span class="sr">The autonomous drone</span></a>
     <a class="lay lay-rover" href="#autonomy" data-src="assets/img/rover.webp" data-label="Autonomous ground vehicle" data-note="Project lead · 19 members">
       <span class="sr">The autonomous ground vehicle</span></a>
-    <a class="lay lay-books" href="https://alfaaz.sujalnegi.tech" target="_blank" rel="noopener" data-src="assets/img/books.webp" data-label="10 books" data-note="Written in English and Hindi">
+    <a class="lay lay-books" href="/books/" data-src="assets/img/books.webp" data-label="10 books" data-note="Written in English and Hindi">
       <span class="sr">My books</span></a>
     <a class="lay lay-mug" href="https://nexara9.me" target="_blank" rel="noopener" data-src="assets/img/mug.webp" data-label="Nexara9" data-note="The venture studio I co-founded">
       <span class="sr">Nexara9</span></a>
@@ -285,6 +287,21 @@
   <p class="work-more">Every project with its full code and an AI that explains it: <a href="https://nexara9.me/projects/" target="_blank" rel="noopener">nexara9.me/projects ↗</a></p>
 </section>
 
+<!-- Books: free to read at /books/ -->
+<section class="books" aria-labelledby="books-title">
+  <div class="books-in">
+    <div>
+      <h2 id="books-title">I also write <em>the textbooks.</em></h2>
+      <p>Python and database systems, from zero to advanced. 1,700+ pages, free to read right here on my site.</p>
+      <a class="btn-pill" href="/books/">Read my books</a>
+    </div>
+    <div class="books-pair">
+      <a href="/books/python/"><img src="/books/img/python-cover.webp" alt="Python Programming, by Sujal Negi" width="680" height="971" loading="lazy"></a>
+      <a href="/books/dbms/"><img src="/books/img/dbms-cover.webp" alt="Database Management Systems, by Sujal Negi" width="680" height="971" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
 <!-- 5. The monitor: my face in amber code; Play shows the 22-second intro -->
 <section class="hello" id="hello" aria-labelledby="hello-title">
   <div class="mon-wrap">
@@ -361,6 +378,7 @@
     <a href="https://www.linkedin.com/in/sujal128005/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://github.com/sujal128005" target="_blank" rel="noopener">GitHub</a>
     <a href="Sujal_Negi_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    <a href="/books/">Free books · Python, DBMS</a>
     <a href="https://alfaaz.sujalnegi.tech" target="_blank" rel="noopener">Poetry · alfaazsujalke</a>
   </div>
   <p class="foot-c">© 2026 Sujal Negi · Co-founder, Nexara9</p>

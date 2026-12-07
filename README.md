@@ -34,6 +34,7 @@ Every project, with its full code, is also on [nexara9.me](https://nexara9.me/pr
 - `Sujal_Negi_Resume.pdf`: résumé, shared as [sujalnegi.tech/resume](https://sujalnegi.tech/resume) (`resume/index.html` opens the PDF)
 - `Sujal_Resume_M.pdf`: mechanical / core-engineering résumé, shared as [sujalnegi.tech/resume-m](https://sujalnegi.tech/resume-m) (`resume-m/index.html` opens the PDF)
 - `_resume/`: résumé source; edit `_resume/resume.html` or `_resume/resume_M.html`, then run `node _resume/build.mjs` (needs Playwright) to rebuild the PDF. GitHub Pages does not publish this folder.
+- `books/`: free textbooks at [sujalnegi.tech/books](https://sujalnegi.tech/books/). To update one, replace its PDF in `books/` and run `python _books/build.py` (needs PyMuPDF and Pillow)
 - favicons and `site.webmanifest`: icons
 - `CNAME`: custom domain for GitHub Pages
 

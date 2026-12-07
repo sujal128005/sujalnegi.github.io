@@ -163,8 +163,10 @@
   scene.addEventListener('pointerleave', () => enter(null));
   const go = (el) => {
     const href = el.getAttribute('href');
+    if (el.dataset.read && SN.openBook) { SN.openBook(el.dataset.read, el, el); return; }
     if (href === '#words-open') { SN.openRoom && SN.openRoom('words', el); return; }
     if (href.startsWith('#')) { const t = document.querySelector(href); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); return; }
+    if (href.startsWith('/')) { location.href = href; return; }
     window.open(href, '_blank', 'noopener');
   };
   // mouse: click opens. touch: the first tap breaks it apart and shows what it is, a second tap opens it.
@@ -175,7 +177,7 @@
     const l = pick(e.clientX, e.clientY);
     if (!l) { showTip(null); lastTouch = null; return; }
     e.preventDefault();
-    if (lastType !== 'mouse' && lastTouch !== l) { lastTouch = l; hot = l; l.play(); showTip(l); return; }
+    if (lastType !== 'mouse' && lastTouch !== l && !l.el.dataset.read) { lastTouch = l; hot = l; l.play(); showTip(l); return; }
     lastTouch = null; go(l.el);
   });
   els.forEach((el) => {

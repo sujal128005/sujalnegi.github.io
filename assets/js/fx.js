@@ -74,7 +74,7 @@
   const nav = document.querySelector('.nav');
   const onScroll = () => nav && nav.classList.toggle('solid', window.scrollY > 24);
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-  const links = Array.from(document.querySelectorAll('.nav-links a'));
+  const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
   const secs = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
   if ('IntersectionObserver' in window) {
     const spy = new IntersectionObserver((es) => es.forEach((e) => {
@@ -84,7 +84,7 @@
   }
 
   // ---- reveal on scroll ----
-  const rv = document.querySelectorAll('.sec-head, .deck, .list li, .skills p, .mon-wrap, .hello-txt, .n9-card, .edu, .work-more');
+  const rv = document.querySelectorAll('.sec-head, .deck, .list li, .skills p, .mon-wrap, .hello-txt, .n9-card, .edu, .work-more, .books-in, .bk-sec');
   rv.forEach((el) => el.classList.add('rv'));
   const showAll = () => rv.forEach((el) => el.classList.add('in'));
   if ('IntersectionObserver' in window && !reduce) {

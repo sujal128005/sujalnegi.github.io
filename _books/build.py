@@ -81,10 +81,11 @@ def page(path, title, desc, body, img, ld):
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="/assets/site.css?v=4">
 <link rel="stylesheet" href="/books/books.css?v=1">
-<link rel="stylesheet" href="/books/reader.css?v=1">
+<link rel="stylesheet" href="/books/reader.css?v=2">
 <script src="/assets/js/fx.js?v=4" defer></script>
 <script src="/assets/js/hero.js?v=4" defer></script>
-<script src="/books/reader.js?v=1" defer></script>
+<script src="/books/turn.js?v=2" defer></script>
+<script src="/books/reader.js?v=2" defer></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>

@@ -100,7 +100,7 @@
 
 <!-- 2. A short statement that lights up as you read -->
 <section class="say" id="about">
-  <p class="say-text" data-light>Engineer by training, builder by instinct. I design vehicle hardware, ship live AI systems and lead a 19-member autonomous vehicle team. When I take on a problem I own all of it: the design, the team, the deadline and the result. <span class="say-quote">I don’t start things to try them. I start them to finish them.</span></p>
+  <p class="say-text" data-light>Engineer by training, builder by instinct. I design vehicle hardware, ship live AI systems and co-found Limen, an AI procurement startup. When I take on a problem I own all of it: the design, the team, the deadline and the result. <span class="say-quote">I don’t start things to try them. I start them to finish them.</span></p>
   <ul class="stats" aria-label="In numbers">
     <li><b data-count="7">7</b><span>products live on the web</span></li>
     <li><b data-count="19">19</b><span>people on my vehicle team</span></li>
@@ -136,7 +136,7 @@
   <canvas class="room-cv" aria-hidden="true"></canvas>
   <svg class="room-wires" aria-hidden="true"></svg>
   <div class="cards">
-    <article class="card c1" data-anchor="0"><p class="card-k">Building now</p><h3>Limen</h3><p>AI purchasing infrastructure. Winner, IBM SkillsBuild South Region 2026.</p><a href="https://limen-peqe.onrender.com" target="_blank" rel="noopener" data-wake>Open live app ↗</a></article>
+    <article class="card c1" data-anchor="0"><p class="card-k">My startup · Co-founder</p><h3>Limen</h3><p>AI purchasing infrastructure. Winner, IBM SkillsBuild South Region 2026.</p></article>
     <article class="card c2" data-anchor="1"><p class="card-k">Building now</p><h3>Housefi</h3><p>Verified home services for India’s tier-2 and tier-3 cities. IBM SkillsBuild national finalist.</p></article>
     <article class="card c3" data-anchor="2"><p class="card-k">Private</p><h3>The Autonomy Program</h3><p>An autonomous car and drone, built to work together.</p></article>
     <article class="card c4 card-folder" data-anchor="3"><p class="card-k">Ideas at 2 AM</p><ul><li>Agents that can’t overspend</li><li>Calls that check every number</li><li>Machines that find their own way</li></ul></article>
@@ -175,16 +175,17 @@
   <div class="deck" tabindex="0" aria-roledescription="carousel" aria-label="Projects">
     <div class="deck-tabs" role="tablist" aria-label="Choose a project">
       <button type="button" role="tab" data-i="0">Limen</button>
-      <button type="button" role="tab" data-i="1">Khata</button>
-      <button type="button" role="tab" data-i="2">STEALTH</button>
-      <button type="button" role="tab" data-i="3">PayPal Attribute</button>
-      <button type="button" role="tab" data-i="4">FlexDrop</button>
-      <button type="button" role="tab" data-i="5">PixelProof</button>
-      <button type="button" role="tab" data-i="6">ArthaNetra</button>
+      <button type="button" role="tab" data-i="1">Housefi</button>
+      <button type="button" role="tab" data-i="2">Khata</button>
+      <button type="button" role="tab" data-i="3">STEALTH</button>
+      <button type="button" role="tab" data-i="4">PayPal Attribute</button>
+      <button type="button" role="tab" data-i="5">FlexDrop</button>
+      <button type="button" role="tab" data-i="6">PixelProof</button>
+      <button type="button" role="tab" data-i="7">ArthaNetra</button>
     </div>
     <div class="deck-view"><div class="deck-track">
 
-      <article class="slide" aria-label="Limen">
+      <article class="slide slide-founder" aria-label="Limen">
         <div class="slide-vis demo" aria-label="Try the spending rule">
           <p class="demo-k">Try the spending rule · Tender: 400 spindle bearings</p>
           <div class="limen-bar"><span class="limen-zone"></span><span class="limen-pin"></span></div>
@@ -195,11 +196,22 @@
           <p class="demo-foot">Drag past the ceiling. Enforced in Solidity, not in a prompt.</p>
         </div>
         <div class="slide-txt">
+          <p class="founder-tag">My startup · Co-founder</p>
           <p class="award">Winner · IBM SkillsBuild South Region Finale 2026</p>
           <h3><small>01</small>Limen</h3>
           <p>AI purchasing infrastructure where the spending limit is enforced, not trusted. A multi-agent tender marketplace that turns a two-to-three-month procurement cycle into days.</p>
           <p class="stack">Solidity · Node.js · React · LLM integration</p>
-          <p class="links"><a href="https://limen-peqe.onrender.com" target="_blank" rel="noopener" data-wake>Live ↗</a></p>
+        </div>
+      </article>
+
+      <article class="slide" aria-label="Housefi">
+        <div class="slide-vis"><div class="win"><i></i><img src="assets/img/shot-housefi.webp" alt="Housefi: home services in one app" loading="lazy" width="1100" height="578"></div></div>
+        <div class="slide-txt">
+          <p class="award">Home services · IBM SkillsBuild national finalist</p>
+          <h3><small>02</small>Housefi</h3>
+          <p>A home-services app for India’s tier-2 and tier-3 cities, with one side for people who need a repair and one for the technicians who do it. It gives blue-collar workers steady work and gives homes verified help: a quote you approve before work starts, a QR ID card and arrival code for every technician, in English and Telugu.</p>
+          <p class="stack">Next.js · TypeScript · three.js · GSAP</p>
+          <p class="links"><a href="https://housefi.tech" target="_blank" rel="noopener" data-wake>Website ↗</a><a href="https://github.com/sujal128005/housefi-website" target="_blank" rel="noopener">Code ↗</a></p>
         </div>
       </article>
 
@@ -215,7 +227,7 @@
         </div>
         <div class="slide-txt">
           <p class="award">2nd Runner-Up · AI Build 2026, Vijayawada</p>
-          <h3><small>02</small>Khata</h3>
+          <h3><small>03</small>Khata</h3>
           <p>A live co-pilot for sales calls. It checks every number a rep quotes against the real product rules and corrects mistakes in about a second. Won at a 24+ hour offline hackathon with 1,039 students from 75+ colleges. Built with Vaishnavi C R.</p>
           <p class="stack">Next.js · TypeScript · SQLite · LLM integration</p>
           <p class="links"><a href="https://khata-avs8.onrender.com/login" target="_blank" rel="noopener" data-wake>Live ↗</a><a href="https://github.com/sujal128005/khata" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/khata/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -226,7 +238,7 @@
         <div class="slide-vis"><div class="win"><i></i><img src="assets/img/shot-stealth.webp" alt="STEALTH dashboard: an agent is about to spend your money" loading="lazy" width="1100" height="688"></div></div>
         <div class="slide-txt">
           <p class="award">Razorpay AI Buildathon</p>
-          <h3><small>03</small>STEALTH · Know Your Agent</h3>
+          <h3><small>04</small>STEALTH · Know Your Agent</h3>
           <p>A trust gateway between AI shopping agents and checkout. It checks that what the agent is buying matches what the human authorised, before anything reaches payment.</p>
           <p class="stack">Next.js · Prisma · Ed25519</p>
           <p class="links"><a href="https://bouncerkya.onrender.com" target="_blank" rel="noopener" data-wake>Live ↗</a><a href="https://github.com/sujal128005/bouncerkya" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/stealth/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -237,7 +249,7 @@
         <div class="slide-vis"><div class="win"><i></i><img src="assets/img/shot-paypal.webp" alt="PayPal Attribute: every AI answer has sources, now every source gets paid" loading="lazy" width="1100" height="688"></div></div>
         <div class="slide-txt">
           <p class="award">Built on the PayPal developer platform</p>
-          <h3><small>04</small>PayPal Attribute</h3>
+          <h3><small>05</small>PayPal Attribute</h3>
           <p>When an AI shopping agent recommends a product, the creators it cited get a fair share of the sale, paid through PayPal.</p>
           <p class="stack">Next.js 15 · PayPal Orders &amp; Payouts · Groq · Gemini</p>
           <p class="links"><a href="https://paypal-attribute.onrender.com/" target="_blank" rel="noopener" data-wake>Live ↗</a><a href="https://github.com/sujal128005/paypal-attribute" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/paypal-attribute/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -248,7 +260,7 @@
         <div class="slide-vis"><div class="win"><i></i><img src="assets/img/flexdrop-world-overview-night.webp" alt="FlexDrop: delivery routes over a city at night" loading="lazy"></div></div>
         <div class="slide-txt">
           <p class="award">Swiggy Food for Thought 2.0</p>
-          <h3><small>05</small>FlexDrop</h3>
+          <h3><small>06</small>FlexDrop</h3>
           <p>Customers trade a little delivery flexibility for a small reward. FlexDrop uses it to batch orders onto fewer, shorter routes.</p>
           <p class="stack">OR-Tools CP-SAT · FastAPI · Machine learning</p>
           <p class="links"><a href="https://flexdrop.onrender.com/app/" target="_blank" rel="noopener" data-wake>Live ↗</a><a href="https://github.com/sujal128005/FlexDrop" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/flexdrop/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -259,7 +271,7 @@
         <div class="slide-vis"><div class="win"><i></i><img src="assets/img/shot-pixelproof.webp" alt="PixelProof Studio: twin gauge puzzles for vision models" loading="lazy" width="1100" height="688"></div></div>
         <div class="slide-txt">
           <p class="award">Vision-model evaluation</p>
-          <h3><small>06</small>PixelProof</h3>
+          <h3><small>07</small>PixelProof</h3>
           <p>A factory of verified visual puzzles that tests whether AI vision models really read gauges, charts and diagrams.</p>
           <p class="stack">Python · NumPy · Pillow</p>
           <p class="links"><a href="https://pixelproof-gk2j.onrender.com" target="_blank" rel="noopener" data-wake>Studio ↗</a><a href="https://github.com/sujal128005/Qwen" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/pixelproof/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -270,7 +282,7 @@
         <div class="slide-vis"><div class="win"><i></i><img src="assets/img/shot-arthanetra.webp" alt="ArthaNetra: see the real price of a loan offer" loading="lazy" width="1100" height="688"></div></div>
         <div class="slide-txt">
           <p class="award">Arthaton 2026 · AI for Finance</p>
-          <h3><small>07</small>ArthaNetra</h3>
+          <h3><small>08</small>ArthaNetra</h3>
           <p>Paste any loan, EMI, credit card or insurance offer and see what it will really cost you, explained in 12 Indian languages.</p>
           <p class="stack">FastAPI · Groq · Gemini</p>
           <p class="links"><a href="https://arthanetra.onrender.com" target="_blank" rel="noopener" data-wake>Live ↗</a><a href="https://github.com/sujal128005/ArthaNetra" target="_blank" rel="noopener">Code ↗</a><a href="https://nexara9.me/projects/arthanetra/" target="_blank" rel="noopener">Deep dive ↗</a></p>
@@ -280,7 +292,7 @@
     </div></div>
     <div class="deck-nav">
       <button class="deck-btn prev" type="button" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-      <p class="deck-count" aria-live="polite"><b>01</b><span class="deck-prog"><i></i></span>07</p>
+      <p class="deck-count" aria-live="polite"><b>01</b><span class="deck-prog"><i></i></span>08</p>
       <button class="deck-btn next" type="button" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
     </div>
   </div>

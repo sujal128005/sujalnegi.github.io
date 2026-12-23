@@ -467,3 +467,12 @@ h1 em, h2 em, h3 em, .foot-say em { font-style: normal; }
 @media (max-width: 820px) { .nav-books { display: block; } .books-in { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .books-pair a { transition: none; } }
 @media (max-width: 820px) { .btn-books { display: none; } }
+
+/* Limen: the founder's own startup, shown a step above the rest */
+.founder-tag { display: inline-block; margin-bottom: 10px; padding: 5px 12px; border-radius: 999px; font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #000; background: linear-gradient(90deg, var(--gold), var(--gold2)); }
+.slide-founder .slide-vis.demo { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(217, 180, 90, .35), 0 24px 70px rgba(217, 180, 90, .14); }
+.slide-founder .slide-txt h3 { background: linear-gradient(90deg, var(--ink), var(--gold2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.slide-founder .slide-txt h3 small { -webkit-text-fill-color: var(--mute); }
+.deck-tabs [data-i="0"]::before { content: "★ "; color: var(--gold); }
+.deck-tabs [data-i="0"][aria-selected=true]::before { color: #0a0a0a; }
+.slide-txt > p.founder-tag { color: #0a0a0a; font: 600 11px/1 var(--mono); letter-spacing: .12em; }

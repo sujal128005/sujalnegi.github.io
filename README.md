@@ -12,7 +12,7 @@ Live at [sujalnegi.tech](https://sujalnegi.tech)
 | Khata | A live co-pilot for sales calls. 2nd Runner-Up, AI Build 2026, Vijayawada | [Code](https://github.com/sujal128005/khata) |
 | STEALTH · Know Your Agent | A trust gateway between AI shopping agents and checkout | [Code](https://github.com/sujal128005/bouncerkya) |
 | PayPal Attribute | Fair pay for the creators an AI shopping agent cites | [Code](https://github.com/sujal128005/paypal-attribute) |
-| FlexDrop | Delivery flexibility, traded for a small reward, batched into fewer routes | [Live](https://flexdrop.onrender.com/app/) · [Code](https://github.com/sujal128005/FlexDrop) |
+| FlexDrop | Delivery flexibility, traded for a small reward, batched into fewer routes | [Code](https://github.com/sujal128005/FlexDrop) |
 | PixelProof | Verified visual puzzles that test AI vision models | [Code](https://github.com/sujal128005/Qwen) |
 | ArthaNetra | The real cost of any loan, EMI or insurance offer, in 12 Indian languages | [Code](https://github.com/sujal128005/ArthaNetra) |
 

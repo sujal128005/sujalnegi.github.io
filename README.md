@@ -9,12 +9,12 @@ Live at [sujalnegi.tech](https://sujalnegi.tech)
 | Project | What it is | Links |
 |---|---|---|
 | Limen | AI purchasing infrastructure where the spending limit is enforced, not trusted. Winner, IBM SkillsBuild South Region Finale 2026 | [Live](https://limen-peqe.onrender.com) |
-| Khata | A live co-pilot for sales calls. 2nd Runner-Up, AI Build 2026, Vijayawada | [Live](https://khata-avs8.onrender.com/login) · [Code](https://github.com/sujal128005/khata) |
-| STEALTH · Know Your Agent | A trust gateway between AI shopping agents and checkout | [Live](https://bouncerkya.onrender.com) · [Code](https://github.com/sujal128005/bouncerkya) |
-| PayPal Attribute | Fair pay for the creators an AI shopping agent cites | [Live](https://paypal-attribute.onrender.com/) · [Code](https://github.com/sujal128005/paypal-attribute) |
+| Khata | A live co-pilot for sales calls. 2nd Runner-Up, AI Build 2026, Vijayawada | [Code](https://github.com/sujal128005/khata) |
+| STEALTH · Know Your Agent | A trust gateway between AI shopping agents and checkout | [Code](https://github.com/sujal128005/bouncerkya) |
+| PayPal Attribute | Fair pay for the creators an AI shopping agent cites | [Code](https://github.com/sujal128005/paypal-attribute) |
 | FlexDrop | Delivery flexibility, traded for a small reward, batched into fewer routes | [Live](https://flexdrop.onrender.com/app/) · [Code](https://github.com/sujal128005/FlexDrop) |
-| PixelProof | Verified visual puzzles that test AI vision models | [Studio](https://pixelproof-gk2j.onrender.com) · [Code](https://github.com/sujal128005/Qwen) |
-| ArthaNetra | The real cost of any loan, EMI or insurance offer, in 12 Indian languages | [Live](https://arthanetra.onrender.com) · [Code](https://github.com/sujal128005/ArthaNetra) |
+| PixelProof | Verified visual puzzles that test AI vision models | [Code](https://github.com/sujal128005/Qwen) |
+| ArthaNetra | The real cost of any loan, EMI or insurance offer, in 12 Indian languages | [Code](https://github.com/sujal128005/ArthaNetra) |
 
 Every project, with its full code, is also on [nexara9.me](https://nexara9.me/projects/).
 

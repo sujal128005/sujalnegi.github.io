@@ -186,14 +186,14 @@
   {
     const el = document.getElementById('room-eyes'), R = roomCanvas(el), world = el.querySelector('.fly-world'), count = el.querySelector('.eyes-n');
     const items = [
-      ['shot-stealth.webp', 'STEALTH', 'Know Your Agent', 'https://bouncerkya.onrender.com'],
-      ['shot-arthanetra.webp', 'ArthaNetra', 'See the real price', 'https://arthanetra.onrender.com'],
+      ['shot-stealth.webp', 'STEALTH', 'Know Your Agent', 'https://github.com/sujal128005/bouncerkya'],
+      ['shot-arthanetra.webp', 'ArthaNetra', 'See the real price', 'https://github.com/sujal128005/ArthaNetra'],
       ['flexdrop-world-overview-night.webp', 'FlexDrop', 'Fewer, shorter routes', 'https://flexdrop.onrender.com/app/'],
-      ['shot-paypal.webp', 'PayPal Attribute', 'Every source gets paid', 'https://paypal-attribute.onrender.com/'],
-      ['shot-pixelproof.webp', 'PixelProof', 'Do vision models really read?', 'https://pixelproof-gk2j.onrender.com'],
-      ['arthanetra-verdict.webp', 'ArthaNetra', 'The verdict, in 12 languages', 'https://arthanetra.onrender.com'],
+      ['shot-paypal.webp', 'PayPal Attribute', 'Every source gets paid', 'https://github.com/sujal128005/paypal-attribute'],
+      ['shot-pixelproof.webp', 'PixelProof', 'Do vision models really read?', 'https://github.com/sujal128005/Qwen'],
+      ['arthanetra-verdict.webp', 'ArthaNetra', 'The verdict, in 12 languages', 'https://github.com/sujal128005/ArthaNetra'],
       ['shot-flexdrop.webp', 'FlexDrop', 'The student checkout', 'https://flexdrop.onrender.com/app/'],
-      ['shot-khata.webp', 'Khata', 'The rules decide', 'https://khata-avs8.onrender.com/login'],
+      ['shot-khata.webp', 'Khata', 'The rules decide', 'https://github.com/sujal128005/khata'],
       ['flexdrop-operations-dashboard.webp', 'FlexDrop', 'Operations dashboard', 'https://flexdrop.onrender.com/app/'],
     ];
     const GAPZ = 760, nodes = [];

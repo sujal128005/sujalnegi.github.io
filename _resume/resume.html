@@ -46,9 +46,9 @@
   .tag { font-weight: 600; color: var(--accent); }
 
   ul { list-style: none; margin-top: 0.6mm; }
-  li { position: relative; padding-left: 3.4mm; margin-top: 0.2mm; }
-  li::before { content: ""; position: absolute; left: 0.6mm; top: 1.5mm; width: 1.1mm; height: 1.1mm;
-               border-radius: 50%; background: var(--accent); }
+  li { position: relative; padding-left: 3.4mm; margin-top: 1px; line-height: 13px; }
+  li::before { content: "\2022"; position: absolute; left: 0.4mm; top: 0; font-size: 10pt; line-height: 13px; color: var(--accent); }
+  .summary, .also, .skills dt, .skills dd { line-height: 13px; }
   b { font-weight: 600; }
 
   .skills { display: grid; grid-template-columns: 31mm 1fr; row-gap: 0.3mm; column-gap: 2mm; }
@@ -92,11 +92,11 @@
       <span class="title">Co-founder · Limen <span class="role">· AI procurement platform</span><span class="award">IBM SkillsBuild Winner</span><span class="award">RizeOS Winner</span></span>
       <span class="when">Aug 2026 – Present</span>
     </div>
-    <div class="meta"><span class="stack">Node.js, PostgreSQL, Solidity, React, Gemini/Gemma</span></div>
+    <div class="meta"><span class="stack">Node.js, Python, PostgreSQL, React, Solidity, Gemini/Gemma</span></div>
     <ul>
-      <li><span class="tag">Product:</span> designed buyer and supplier workflows for a multi-agent tender marketplace that aims to cut a 2–3-month procurement cycle to days; planned a buyer-first go-to-market where each buyer's vendors seed the supply side.</li>
-      <li><span class="tag">Backend:</span> built the service that scores suppliers on cost, specs and availability, with sealed bidding, escrow, role-gated raise/approve/pay and a tamper-evident audit log.</li>
-      <li><span class="tag">Trust:</span> budget ceilings and price floors are enforced outside the AI so no agent can raise its own limit; the LLM only writes text and a deterministic engine produces every figure (<b>539 automated checks</b>).</li>
+      <li><span class="tag">Product:</span> designed a platform where the buyer's AI agent and each supplier's AI agent negotiate the whole deal: price, delivery, payment terms, warranty and replacement. It aims to cut a 2–3-month buying cycle to days.</li>
+      <li><span class="tag">Backend:</span> built the full flow from request to order: sealed quotes, talks with several suppliers at once, budget checks that include GST, role-based approvals and a tamper-evident audit log.</li>
+      <li><span class="tag">Trust:</span> each side's limits stay private, a rules engine and not the AI sets every price, and a person approves every order; backed by <b>2,000+ automated tests</b>.</li>
     </ul>
   </div>
 
@@ -106,7 +106,7 @@
       <span class="when">Dec 2025 – Present</span>
     </div>
     <ul>
-      <li>Built the website and student preference system; JEE counselling students grew from about <b>150 to nearly 1,100</b>.</li>
+      <li>Built the website and student preference system; JEE counselling students grew by about <b>630%</b>.</li>
     </ul>
   </div>
 
